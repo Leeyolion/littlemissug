@@ -1,149 +1,1450 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>littlemiss.ug</title>
+
+    <title>Register | Little Miss Uganda</title>
+
     <link rel="stylesheet" href="register.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&family=Parisienne&display=swap"
+        rel="stylesheet">
+
 </head>
+
+
 <body>
 
-    <header class="nav">
-        <nav class="navbar">
-            <div class="navbar-container">
-                <a href="index.html" class="navbar-logo"><img src="pics/littlemissuglogo.png" alt=""></a>
 
-                <button class="navbar-toggle">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </button>
+<!-- =========================================================
+     NAVIGATION
+========================================================= -->
 
-                <ul class="navbar-menu">
-                    <li><a href="index.html" >Home</a></li>
-                    <li><a href="">Programs</a></li>
-                    <li><a href="history.html">Wall Of Fame</a></li>
-                    <li><a href="register.html" class="activ">Register</a></li>
-                    <li><a href="Contact.html">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
+<header class="site-header">
+
+    <nav class="navbar">
+
+        <div class="navbar-container">
+
+            <a href="index.html" class="navbar-logo">
+                <img src="pics/littlemissuglogo.png" alt="Little Miss Uganda">
+            </a>
 
 
+            <ul class="navbar-menu">
 
-    <form id="missUgandaForm">
-    <!-- PARTICIPANT SECTION -->
-        <div class="section">
-            <h2>Participant Information</h2>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
 
-            <label>First Name</label>
-            <input type="text" name="firstName" required>
+                <li>
+                    <a href="programs.html">Programs</a>
+                </li>
 
-            <label>Last Name(s)</label>
-            <input type="text" name="lastName" required>
+                <li>
+                    <a href="history.html">Wall Of Fame</a>
+                </li>
 
-            <label>Age</label>
-            <input type="number" name="age" min="4" max="17" required>
+                <li>
+                    <a href="register.html" class="active">Register</a>
+                </li>
 
-            <label>Date of Birth</label>
-            <input type="date" name="dob" required>
+                <li>
+                    <a href="Contact.html">Contact</a>
+                </li>
 
-            <label>City of Birth</label>
-            <input type="text" name="cityOfBirth" required>
+            </ul>
 
-            <label>Area of Residence</label>
-            <input type="text" name="residence" required>
 
-            <label>School</label>
-            <input type="text" name="school" required>
+            <a href="register.html" class="nav-register">
+                Register
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
 
-            <label>District</label>
-            <input type="text" name="district" required>
+
+            <button class="navbar-toggle" aria-label="Open navigation">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
         </div>
 
-        <!-- PARENT SECTION -->
-        <div class="section">
-            <h2>Parent / Guardian Information</h2>
+    </nav>
 
-            <label>Parent / Guardian Name</label>
-            <input type="text" name="parentName" required>
-
-            <label>Phone Number</label>
-            <input type="text" name="phone" required>
-
-            <label>Email Address (Optional)</label>
-            <input type="email" name="email">
-
-            <label>National Identification Number (NIN)</label>
-            <input type="text" name="nin" id="nin" length="14" required>
-        </div>
-
-        <!-- DATA SECTION -->
-        <div class="section">
-            <h2>Upload Applicant Photos</h2>
-
-            <label>Photo 1</label>
-            <input type="file" name="photo1" accept="image/*" required>
-
-            <label>Photo 2</label>
-            <input type="file" name="photo2" accept="image/*" required>
-
-            <label>Photo 3</label>
-            <input type="file" name="photo3" accept="image/*" required>
-        </div>
-
-        <input type="submit" value="Submit Application">
-    </form>
+</header>
 
 
-    <footer class="footer">
-        <div class="container">
-            <div class="row">
-                <div class="footer-col">
-                    <h4>Quick Search</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="#">Programs</a></li>
-                        <li><a href="history.html">History</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>company</h4>
-                    <ul>
-                        <li><a href="#">about us</a></li>
-                        <li><a href="#">our services</a></li>
-                        <li><a href="#">privacy policy</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>get help</h4>
-                    <ul>
-                        <li><a href="Contact.html">Contact Us</a></li>
-                        <li><a href="register.html">Register</a></li>
-                        <li><a href="#">Terms And Conditions</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>follow us</h4>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-x-twitter"></i></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
 
-    <div class="footerbottom">
-        <p class="bottom">&copy;Little Miss Uganda 2025. All rights reserved.</p>
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="register-hero">
+
+    <div class="hero-glow hero-glow-one"></div>
+    <div class="hero-glow hero-glow-two"></div>
+
+    <div class="hero-decoration decoration-one">✦</div>
+    <div class="hero-decoration decoration-two">✧</div>
+
+
+    <div class="hero-content">
+
+        <span class="eyebrow">
+            LITTLE MISS UGANDA • YEAR 10
+        </span>
+
+        <h1>
+            Her Journey
+            <span>Begins Here.</span>
+        </h1>
+
+        <p>
+            Every crown begins with a first step.
+            Give her the opportunity to discover her confidence,
+            celebrate her uniqueness and become part of
+            the Little Miss Uganda family.
+        </p>
+
+        <a href="#registration" class="hero-button">
+            Begin Registration
+            <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
     </div>
 
 
-</body>
+    <div class="hero-side-note">
 
-<script src="script.js"></script>
+        <span>10</span>
+
+        <p>
+            YEARS OF
+            <br>
+            CELEBRATING
+            <br>
+            HER
+        </p>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =========================================================
+     CATEGORY INTRO
+========================================================= -->
+
+<section class="category-section" id="registration">
+
+    <div class="section-heading">
+
+        <div class="section-label">
+            <span></span>
+            FIND HER PLACE
+            <span></span>
+        </div>
+
+        <h2>
+            Every Girl Has
+            <em>Her Moment.</em>
+        </h2>
+
+        <p>
+            Select the category that best represents
+            her stage in the Little Miss Uganda journey.
+        </p>
+
+    </div>
+
+
+    <div class="category-selector">
+
+
+        <button class="category-option active"
+                type="button"
+                data-category="Little">
+
+            <div class="category-image">
+                <img src="pics/Little.jpg" alt="Little category">
+            </div>
+
+            <div class="category-info">
+
+                <span>01</span>
+
+                <h3>Little</h3>
+
+                <p>
+                    The flagship category.
+                </p>
+
+            </div>
+
+            <div class="category-check">
+                <i class="fa-solid fa-check"></i>
+            </div>
+
+        </button>
+
+
+
+        <button class="category-option"
+                type="button"
+                data-category="Teen">
+
+            <div class="category-image">
+                <img src="pics/Teen.jpg" alt="Teen category">
+            </div>
+
+            <div class="category-info">
+
+                <span>02</span>
+
+                <h3>Teen</h3>
+
+                <p>
+                    Growing into leadership.
+                </p>
+
+            </div>
+
+            <div class="category-check">
+                <i class="fa-solid fa-check"></i>
+            </div>
+
+        </button>
+
+
+
+        <button class="category-option"
+                type="button"
+                data-category="Mini">
+
+            <div class="category-image">
+                <img src="pics/Mini.jpg" alt="Mini category">
+            </div>
+
+            <div class="category-info">
+
+                <span>03</span>
+
+                <h3>Mini</h3>
+
+                <p>
+                    Confidence begins to bloom.
+                </p>
+
+            </div>
+
+            <div class="category-check">
+                <i class="fa-solid fa-check"></i>
+            </div>
+
+        </button>
+
+
+
+        <button class="category-option"
+                type="button"
+                data-category="Toto">
+
+            <div class="category-image">
+                <img src="pics/Toto.jpg" alt="Toto category">
+            </div>
+
+            <div class="category-info">
+
+                <span>04</span>
+
+                <h3>Toto</h3>
+
+                <p>
+                    The beginning of her journey.
+                </p>
+
+            </div>
+
+            <div class="category-check">
+                <i class="fa-solid fa-check"></i>
+            </div>
+
+        </button>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     REGISTRATION FORM
+========================================================= -->
+
+<section class="form-section">
+
+    <div class="form-wrapper">
+
+
+        <!-- FORM HEADER -->
+
+        <div class="form-header">
+
+            <div>
+
+                <span class="form-kicker">
+                    OFFICIAL REGISTRATION
+                </span>
+
+                <h2>
+                    Tell Us About
+                    <em>Her.</em>
+                </h2>
+
+            </div>
+
+            <div class="form-year">
+                <strong>10</strong>
+                <span>TH<br>YEAR</span>
+            </div>
+
+        </div>
+
+
+
+        <!-- PROGRESS -->
+
+        <div class="progress-area">
+
+            <div class="progress-line">
+                <span id="progressBar"></span>
+            </div>
+
+            <div class="progress-steps">
+
+                <div class="progress-step active" data-step="1">
+                    <span>01</span>
+                    <small>Her Details</small>
+                </div>
+
+                <div class="progress-step" data-step="2">
+                    <span>02</span>
+                    <small>Guardian</small>
+                </div>
+
+                <div class="progress-step" data-step="3">
+                    <span>03</span>
+                    <small>Her Story</small>
+                </div>
+
+                <div class="progress-step" data-step="4">
+                    <span>04</span>
+                    <small>Consent</small>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- FORM -->
+
+        <form id="registrationForm">
+
+
+            <!-- =================================================
+                 STEP 1
+            ================================================= -->
+
+            <div class="form-step active" data-step="1">
+
+                <div class="step-heading">
+
+                    <span>01 / HER DETAILS</span>
+
+                    <h3>
+                        Let's meet
+                        <em>her.</em>
+                    </h3>
+
+                    <p>
+                        Tell us a little about the young lady
+                        beginning her Little Miss Uganda journey.
+                    </p>
+
+                </div>
+
+
+                <div class="fields-grid">
+
+                    <div class="field full">
+
+                        <label for="childName">
+                            Full Name *
+                        </label>
+
+                        <div class="input-box">
+                            <i class="fa-regular fa-user"></i>
+
+                            <input
+                                type="text"
+                                id="childName"
+                                name="childName"
+                                placeholder="Enter her full name"
+                                required>
+                        </div>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="dob">
+                            Date of Birth *
+                        </label>
+
+                        <div class="input-box">
+                            <i class="fa-regular fa-calendar"></i>
+
+                            <input
+                                type="date"
+                                id="dob"
+                                name="dob"
+                                required>
+                        </div>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="category">
+                            Selected Category *
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-crown"></i>
+
+                            <select id="category"
+                                    name="category"
+                                    required>
+
+                                <option value="Little" selected>
+                                    Little
+                                </option>
+
+                                <option value="Teen">
+                                    Teen
+                                </option>
+
+                                <option value="Mini">
+                                    Mini
+                                </option>
+
+                                <option value="Toto">
+                                    Toto
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="district">
+                            District *
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <select id="district"
+                                    name="district"
+                                    required>
+
+                                <option value="">
+                                    Select district
+                                </option>
+
+                                <option>Kampala</option>
+                                <option>Wakiso</option>
+                                <option>Mukono</option>
+                                <option>Jinja</option>
+                                <option>Mbarara</option>
+                                <option>Gulu</option>
+                                <option>Mbale</option>
+                                <option>Fort Portal</option>
+                                <option>Masaka</option>
+                                <option>Entebbe</option>
+                                <option>Other</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="school">
+                            School
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-school"></i>
+
+                            <input
+                                type="text"
+                                id="school"
+                                name="school"
+                                placeholder="School name">
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="field full">
+
+                        <label for="nationality">
+                            Nationality *
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-earth-africa"></i>
+
+                            <input
+                                type="text"
+                                id="nationality"
+                                name="nationality"
+                                value="Ugandan"
+                                required>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-actions">
+
+                    <button type="button"
+                            class="next-button"
+                            data-next="2">
+
+                        Continue
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 STEP 2 — PARENT / GUARDIAN
+            ================================================= -->
+
+            <div class="form-step" data-step="2">
+
+                <div class="step-heading">
+
+                    <span>02 / PARENT OR GUARDIAN</span>
+
+                    <h3>
+                        Her support
+                        <em>system.</em>
+                    </h3>
+
+                    <p>
+                        A parent or legal guardian must complete
+                        this section on behalf of the participant.
+                    </p>
+
+                </div>
+
+
+                <div class="guardian-notice">
+
+                    <i class="fa-solid fa-shield-heart"></i>
+
+                    <p>
+                        Parent or guardian information is collected
+                        for participant verification, communication
+                        and safeguarding purposes.
+                    </p>
+
+                </div>
+
+
+                <div class="fields-grid">
+
+
+                    <div class="field full">
+
+                        <label for="guardianName">
+                            Parent / Guardian Full Name *
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-regular fa-user"></i>
+
+                            <input
+                                type="text"
+                                id="guardianName"
+                                name="guardianName"
+                                placeholder="Enter parent or guardian name"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="field">
+
+                        <label for="relationship">
+                            Relationship *
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-people-arrows"></i>
+
+                            <select
+                                id="relationship"
+                                name="relationship"
+                                required>
+
+                                <option value="">
+                                    Select relationship
+                                </option>
+
+                                <option>Mother</option>
+                                <option>Father</option>
+                                <option>Legal Guardian</option>
+                                <option>Other</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="field">
+
+                        <label for="guardianPhone">
+                            Phone Number *
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            <input
+                                type="tel"
+                                id="guardianPhone"
+                                name="guardianPhone"
+                                placeholder="+256 7XX XXX XXX"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="field">
+
+                        <label for="guardianEmail">
+                            Email Address *
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="guardianEmail"
+                                name="guardianEmail"
+                                placeholder="parent@example.com"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- NIN -->
+
+                    <div class="field">
+
+                        <label for="guardianNin">
+                            Parent / Guardian NIN *
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-id-card"></i>
+
+                            <input
+                                type="text"
+                                id="guardianNin"
+                                name="guardianNin"
+                                placeholder="Enter NIN number"
+                                maxlength="20"
+                                autocomplete="off"
+                                required>
+
+                        </div>
+
+                        <small class="field-note">
+                            Enter the NIN belonging to the parent
+                            or legal guardian.
+                        </small>
+
+                    </div>
+
+
+
+                    <div class="field">
+
+                        <label for="guardianDistrict">
+                            Residential District *
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <select
+                                id="guardianDistrict"
+                                name="guardianDistrict"
+                                required>
+
+                                <option value="">
+                                    Select district
+                                </option>
+
+                                <option>Kampala</option>
+                                <option>Wakiso</option>
+                                <option>Mukono</option>
+                                <option>Jinja</option>
+                                <option>Mbarara</option>
+                                <option>Gulu</option>
+                                <option>Mbale</option>
+                                <option>Other</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="field full">
+
+                        <label for="guardianAddress">
+                            Residential Address
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-house"></i>
+
+                            <input
+                                type="text"
+                                id="guardianAddress"
+                                name="guardianAddress"
+                                placeholder="Area / town / residential address">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-actions">
+
+                    <button type="button"
+                            class="back-button"
+                            data-back="1">
+
+                        <i class="fa-solid fa-arrow-left"></i>
+
+                        Back
+
+                    </button>
+
+
+                    <button type="button"
+                            class="next-button"
+                            data-next="3">
+
+                        Continue
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 STEP 3 — HER STORY
+            ================================================= -->
+
+            <div class="form-step" data-step="3">
+
+                <div class="step-heading">
+
+                    <span>03 / HER STORY</span>
+
+                    <h3>
+                        Let us discover
+                        <em>her.</em>
+                    </h3>
+
+                    <p>
+                        This is where we get to know the personality,
+                        talents and dreams behind the young queen.
+                    </p>
+
+                </div>
+
+
+                <div class="fields-grid">
+
+
+                    <div class="field full">
+
+                        <label for="talent">
+                            What is her talent?
+                        </label>
+
+                        <div class="input-box textarea-box">
+
+                            <i class="fa-solid fa-star"></i>
+
+                            <textarea
+                                id="talent"
+                                name="talent"
+                                maxlength="500"
+                                placeholder="Tell us about her talent — dancing, singing, speaking, modelling, sports, art, etc."></textarea>
+
+                        </div>
+
+                        <div class="character-count">
+                            <span id="talentCount">0</span>/500
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="field full">
+
+                        <label for="reason">
+                            Why would you like her to participate?
+                        </label>
+
+                        <div class="input-box textarea-box">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                            <textarea
+                                id="reason"
+                                name="reason"
+                                maxlength="700"
+                                placeholder="Tell us what you hope she gains from the Little Miss Uganda experience."></textarea>
+
+                        </div>
+
+                        <div class="character-count">
+                            <span id="reasonCount">0</span>/700
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="field full">
+
+                        <label for="experience">
+                            Previous Pageant Experience
+                        </label>
+
+                        <div class="input-box textarea-box">
+
+                            <i class="fa-solid fa-crown"></i>
+
+                            <textarea
+                                id="experience"
+                                name="experience"
+                                maxlength="500"
+                                placeholder="Has she participated in any pageants, competitions or similar programs before?"></textarea>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="field full">
+
+                        <label for="dream">
+                            What does she dream of becoming?
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                            <input
+                                type="text"
+                                id="dream"
+                                name="dream"
+                                placeholder="Her dream / aspiration">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-actions">
+
+                    <button type="button"
+                            class="back-button"
+                            data-back="2">
+
+                        <i class="fa-solid fa-arrow-left"></i>
+
+                        Back
+
+                    </button>
+
+
+                    <button type="button"
+                            class="next-button"
+                            data-next="4">
+
+                        Continue
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 STEP 4 — CONSENT
+            ================================================= -->
+
+            <div class="form-step" data-step="4">
+
+                <div class="step-heading">
+
+                    <span>04 / CONFIRMATION</span>
+
+                    <h3>
+                        One final
+                        <em>step.</em>
+                    </h3>
+
+                    <p>
+                        Please review the information and confirm
+                        that you are ready to submit her registration.
+                    </p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <div class="summary-top">
+
+                        <span>APPLICATION SUMMARY</span>
+
+                        <i class="fa-solid fa-crown"></i>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>Participant</span>
+                        <strong id="summaryName">—</strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>Category</span>
+                        <strong id="summaryCategory">Little</strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>Parent / Guardian</span>
+                        <strong id="summaryGuardian">—</strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>District</span>
+                        <strong id="summaryDistrict">—</strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="consent-box">
+
+
+                    <label class="check-row">
+
+                        <input
+                            type="checkbox"
+                            id="consent"
+                            name="consent"
+                            required>
+
+                        <span class="custom-check">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+
+                        <p>
+                            I confirm that I am the parent or legal
+                            guardian of the participant and that the
+                            information provided in this application
+                            is accurate.
+                        </p>
+
+                    </label>
+
+
+
+                    <label class="check-row">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                            required>
+
+                        <span class="custom-check">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+
+                        <p>
+                            I agree to the Little Miss Uganda
+                            <a href="terms.html">Terms & Conditions</a>
+                            and understand that registration does not
+                            automatically guarantee selection.
+                        </p>
+
+                    </label>
+
+
+
+                    <label class="check-row">
+
+                        <input
+                            type="checkbox"
+                            id="communication"
+                            name="communication">
+
+                        <span class="custom-check">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+
+                        <p>
+                            I agree to receive registration updates
+                            and important communication from
+                            Little Miss Uganda.
+                        </p>
+
+                    </label>
+
+                </div>
+
+
+                <div class="privacy-note">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <span>
+                        Your information is intended for registration,
+                        verification and communication purposes.
+                        Please keep your NIN information secure.
+                    </span>
+
+                </div>
+
+
+                <div class="form-actions">
+
+                    <button type="button"
+                            class="back-button"
+                            data-back="3">
+
+                        <i class="fa-solid fa-arrow-left"></i>
+
+                        Back
+
+                    </button>
+
+
+                    <button type="submit"
+                            class="submit-button">
+
+                        Submit Registration
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     WHAT HAPPENS NEXT
+========================================================= -->
+
+<section class="journey-section">
+
+    <div class="section-heading">
+
+        <div class="section-label">
+            <span></span>
+            WHAT HAPPENS NEXT
+            <span></span>
+        </div>
+
+        <h2>
+            From Registration
+            <em>To The Crown.</em>
+        </h2>
+
+    </div>
+
+
+    <div class="journey-grid">
+
+
+        <div class="journey-item">
+
+            <span class="journey-number">01</span>
+
+            <div class="journey-icon">
+                <i class="fa-solid fa-pen"></i>
+            </div>
+
+            <h3>Registration</h3>
+
+            <p>
+                Submit her official application
+                through our registration portal.
+            </p>
+
+        </div>
+
+
+
+        <div class="journey-item">
+
+            <span class="journey-number">02</span>
+
+            <div class="journey-icon">
+                <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+
+            <h3>Confirmation</h3>
+
+            <p>
+                Our team reviews the application
+                and contacts the parent or guardian.
+            </p>
+
+        </div>
+
+
+
+        <div class="journey-item">
+
+            <span class="journey-number">03</span>
+
+            <div class="journey-icon">
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h3>Screening</h3>
+
+            <p>
+                Selected participants proceed through
+                the official pageant process.
+            </p>
+
+        </div>
+
+
+
+        <div class="journey-item">
+
+            <span class="journey-number">04</span>
+
+            <div class="journey-icon">
+                <i class="fa-solid fa-crown"></i>
+            </div>
+
+            <h3>Her Journey</h3>
+
+            <p>
+                She begins an unforgettable experience
+                of confidence, talent and culture.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     FINAL CTA
+========================================================= -->
+
+<section class="final-cta">
+
+    <div class="cta-star">✦</div>
+
+    <span>
+        HER STORY STARTS WITH A STEP
+    </span>
+
+    <h2>
+        Let Her
+        <em>Shine.</em>
+    </h2>
+
+    <p>
+        Ten years of celebrating young Ugandan girls.
+        One more beautiful journey is waiting to begin.
+    </p>
+
+    <a href="#registration" class="cta-button">
+        Register Her
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+</section>
+
+
+
+<!-- =========================================================
+     SUCCESS MODAL
+========================================================= -->
+
+<div class="success-modal" id="successModal">
+
+    <div class="success-card">
+
+        <button class="close-success" id="closeSuccess">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="success-icon">
+            <i class="fa-solid fa-crown"></i>
+        </div>
+
+        <span>REGISTRATION RECEIVED</span>
+
+        <h2>
+            Her Journey
+            <em>Has Begun.</em>
+        </h2>
+
+        <p>
+            Thank you for registering with Little Miss Uganda.
+            Our team will review the application and contact
+            the parent or guardian using the information provided.
+        </p>
+
+        <button class="success-button" id="successOkay">
+            Continue
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="footer">
+
+    <div class="footer-top">
+
+
+        <div class="footer-brand">
+
+            <img src="pics/littlemissuglogo.png"
+                 alt="Little Miss Uganda">
+
+            <p>
+                Celebrating the beauty, talent, culture
+                and confidence of Uganda's children.
+            </p>
+
+            <div class="footer-socials">
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Explore</h4>
+
+            <a href="index.html">Home</a>
+            <a href="programs.html">Programs</a>
+            <a href="history.html">Wall Of Fame</a>
+            <a href="register.html">Register</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Information</h4>
+
+            <a href="index.html">About Us</a>
+            <a href="programs.html">Our Programs</a>
+            <a href="terms.html">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Let's Talk</h4>
+
+            <a href="Contact.html">Contact Us</a>
+
+            <a href="register.html">
+                Join Little Miss Uganda
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <span>
+            © Little Miss Uganda 2026. All rights reserved.
+        </span>
+
+        <span>
+            Made with
+            <i class="fa-solid fa-heart"></i>
+            for every little dreamer.
+        </span>
+
+    </div>
+
+</footer>
+
+
+<script src="register.js"></script>
+
+</body>
 </html>
