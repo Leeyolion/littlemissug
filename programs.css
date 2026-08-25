@@ -4,6 +4,7 @@
 ========================================================= */
 
 :root {
+    color-scheme: light only;
 
     --pink: #ed6f9c;
     --pink-dark: #d95787;
@@ -33,14 +34,16 @@
 
 html {
     scroll-behavior: smooth;
+    color-scheme: light only;
+    background: #fffdfb;
 }
 
 
 body {
 
-    background: var(--cream);
-
-    color: var(--text);
+    background: #fffdfb;
+    color: #3d3036;
+    color-scheme: light only;
 
     font-family: var(--sans);
 
